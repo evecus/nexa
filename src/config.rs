@@ -348,11 +348,11 @@ fn default_router_access_controls() -> Vec<RouterAccessControl> {
             RouterAccessControl {
                 id: "router-default-bypass".into(),
                 enabled: true,
-                user: vec!["dnsmasq", "ftp", "logd", "nobody", "ntp", "ubus"]
+                user: vec!["dnsmasq", "ftp", "logd", "ntp", "ubus"]
                     .into_iter()
                     .map(|s| s.to_string())
                     .collect(),
-                group: vec!["dnsmasq", "ftp", "logd", "nogroup", "ntp", "ubus"]
+                group: vec!["dnsmasq", "ftp", "logd", "ntp", "ubus"]
                     .into_iter()
                     .map(|s| s.to_string())
                     .collect(),
@@ -388,11 +388,11 @@ fn default_router_access_controls() -> Vec<RouterAccessControl> {
         RouterAccessControl {
             id: "router-default-bypass".into(),
             enabled: true,
-            user: vec!["nobody", "systemd-network", "systemd-resolve", "_chrony", "sshd"]
+            user: vec!["systemd-network", "systemd-resolve", "_chrony", "sshd"]
                 .into_iter()
                 .map(|s| s.to_string())
                 .collect(),
-            group: vec!["nogroup", "systemd-network", "systemd-resolve", "_chrony", "_ssh"]
+            group: vec!["systemd-network", "systemd-resolve", "_chrony", "_ssh"]
                 .into_iter()
                 .map(|s| s.to_string())
                 .collect(),
